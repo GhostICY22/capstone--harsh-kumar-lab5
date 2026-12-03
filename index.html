@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roamly | Custom Holidays & Guided Tours</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header>
+    <a href="#" class="brand">Roamly</a>
+    <nav>
+      <ul>
+        <li><a href="#places">Destinations</a></li>
+        <li><a href="#tours">Tour Plans</a></li>
+        <li><a href="#about">Why Us</a></li>
+        <li><a href="#booking">Book a Trip</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <body id="main">
+
+    <section class="hero">
+      <div class="hero-box">
+        <span class="pill">2026 Season Open</span>
+        <h1>Find Your Next Great Adventure with Roamly</h1>
+        <p>Handcrafted international trips with local guides, boutique stays, and flexible dates.</p>
+        <a href="#tours" class="btn">View Tour Plans</a>
+      </div>
+    </section>
+
+    <section id="places">
+      <h2>Top Picks This Season</h2>
+      <div class="grid-4">
+        <article class="card">
+          <img src="./maldives.webp" alt="White sandy beach and clear blue water in Maldives">
+          <div class="card-body">
+            <h3>Maldives</h3>
+            <p>Crystal clear lagoons, coral reefs, and white sandy beaches.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./paris.jpg" alt="Evening view of Paris streets and Eiffel Tower">
+          <div class="card-body">
+            <h3>Paris, France</h3>
+            <p>Historic boulevards, iconic landmarks, and riverside cafes.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./bali.jpg" alt="Green rice terraces and tropical coast in Bali">
+          <div class="card-body">
+            <h3>Bali, Indonesia</h3>
+            <p>Lush rice terraces, cliffside temples, and tropical beaches.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./nyc.avif" alt="New York skyline and waterfront">
+          <div class="card-body">
+            <h3>New York, USA</h3>
+            <p>Iconic skylines, vibrant neighborhoods, and world-class museums.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="tours" class="tint-bg">
+      <h2>Curated Tour Plans</h2>
+      <div class="grid-3">
+        <article class="card plan-card">
+          <div class="card-body">
+            <h3>Maldives Island Escape</h3>
+            <p class="days">6 Days / 5 Nights</p>
+            <p class="price">$1,499</p>
+            <ul>
+              <li>Beachfront villa stay with breakfast</li>
+              <li>Guided coral reef snorkeling</li>
+              <li>Airport speedboat transfers</li>
+            </ul>
+            <a href="#booking" class="btn">Reserve Seat</a>
+          </div>
+        </article>
+
+        <article class="card plan-card featured">
+          <div class="card-body">
+            <span class="pill">Most Popular</span>
+            <h3>Paris City Discovery</h3>
+            <p class="days">5 Days / 4 Nights</p>
+            <p class="price">$1,199</p>
+            <ul>
+              <li>Skip-the-line Louvre entry pass</li>
+              <li>Evening River Seine boat cruise</li>
+              <li>Central boutique hotel stay</li>
+            </ul>
+            <a href="#booking" class="btn">Reserve Seat</a>
+          </div>
+        </article>
+
+        <article class="card plan-card">
+          <div class="card-body">
+            <h3>Bali Tropical Trail</h3>
+            <p class="days">6 Days / 5 Nights</p>
+            <p class="price">$999</p>
+            <ul>
+              <li>Ubud rice terrace &amp; waterfall tour</li>
+              <li>Uluwatu temple sunset visit</li>
+              <li>Private local cab transfers</li>
+            </ul>
+            <a href="#booking" class="btn">Reserve Seat</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>Why Travel With Roamly</h2>
+      <div class="split-2">
+        <div class="info-stack">
+          <article class="card">
+            <div class="card-body">
+              <h3>Small Group Sizes</h3>
+              <p>We cap tours at 12 travelers so you never feel stuck in a crowded bus.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <h3>Local Trip Coordinators</h3>
+              <p>Every route is led by certified local guides who know hidden food and photo spots.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <h3>Zero Hidden Fees</h3>
+              <p>All airport transfers, hotel taxes, and entry tickets are listed upfront.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="info-stack">
+          <article class="card">
+            <div class="card-body">
+              <h3>Traveler Feedback</h3>
+              <p>"Our Bali transfers and Ubud tours were organized down to the minute. Best trip of the year."</p>
+              <p class="author">— Ananya Gupta</p>
+            </div>
+          </article>
+
+          <aside>
+            <h3>Quick Visa &amp; Packing Note</h3>
+            <p>Check passport validity (minimum 6 months) and pack light breathable clothes for Maldives and Bali routes.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="tint-bg">
+      <h2>Request a Custom Itinerary</h2>
+      <form action="#" method="post">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Your full name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="package">Choose Tour Plan</label>
+        <select id="package" name="package" required>
+          <option value="">Select a tour</option>
+          <option value="maldives">Maldives Island Escape ($1,499)</option>
+          <option value="paris">Paris City Discovery ($1,199)</option>
+          <option value="bali">Bali Tropical Trail ($999)</option>
+          <option value="newyork">New York Custom Break</option>
+        </select>
+
+        <label for="date">Preferred Month / Date</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="details">Trip Notes</label>
+        <textarea id="details" name="details" rows="3" placeholder="Number of travelers or custom requests"></textarea>
+
+        <button type="submit" class="btn">Send Request</button>
+      </form>
+    </section>
+
+  </body>
+
+  <footer>
+    <strong>Roamly</strong>
+    <ul>
+      <li><a href="#places">Destinations</a></li>
+      <li><a href="#tours">Tour Plans</a></li>
+      <li><a href="#about">Why Us</a></li>
+      <li><a href="#booking">Book a Trip</a></li>
+    </ul>
+    <p>&copy; 2026 Roamly Tours. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
